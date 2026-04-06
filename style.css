@@ -27,6 +27,30 @@ body {
   --section-title: #bec0d3;
 }
 
+.construction-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(21, 18, 38, 0.92);
+  backdrop-filter: blur(4px);
+}
+
+.construction-overlay__message {
+  margin: 0;
+  padding: 0 1.5rem;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: clamp(1.125rem, 4vw, 1.75rem);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--pages-unselected);
+  text-align: center;
+  animation: none;
+  transform: none;
+}
+
 #three-background {
   top: 0;
   left: 0;
